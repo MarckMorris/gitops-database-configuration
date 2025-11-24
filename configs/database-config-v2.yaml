@@ -1,0 +1,27 @@
+version: "2.0.0"
+description: "Updated configuration with performance improvements"
+
+settings:
+  max_connections:
+    value: "200"
+    description: "Maximum number of database connections - INCREASED"
+  
+  shared_buffers:
+    value: "512MB"
+    description: "Shared memory buffers - DOUBLED"
+  
+  work_mem:
+    value: "8MB"
+    description: "Memory for query operations - INCREASED"
+  
+  maintenance_work_mem:
+    value: "128MB"
+    description: "Memory for maintenance operations - DOUBLED"
+  
+  log_min_duration:
+    value: "500"
+    description: "Log queries slower than this (ms) - MORE AGGRESSIVE"
+  
+  effective_cache_size:
+    value: "1GB"
+    description: "Planner estimate of cache size - NEW"

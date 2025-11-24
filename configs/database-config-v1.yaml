@@ -1,0 +1,23 @@
+version: "1.0.0"
+description: "Initial database configuration"
+
+settings:
+  max_connections:
+    value: "100"
+    description: "Maximum number of database connections"
+  
+  shared_buffers:
+    value: "256MB"
+    description: "Shared memory buffers"
+  
+  work_mem:
+    value: "4MB"
+    description: "Memory for query operations"
+  
+  maintenance_work_mem:
+    value: "64MB"
+    description: "Memory for maintenance operations"
+  
+  log_min_duration:
+    value: "1000"
+    description: "Log queries slower than this (ms)"
